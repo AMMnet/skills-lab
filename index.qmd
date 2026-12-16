@@ -12,5 +12,5 @@ title-block-banner: true
 comments: false
 ---
 
-Have prepared materials from an AMMnet Analytics Skills Lab session? [Contribute a post](contribute.qmd) so others can learn from them.
+Have prepared materials from an AMMnet Analytics Skills Lab session? [Contribute a post](contribute.qmd) so others can learn from them. Learn more on the [AMMnet home page](https://www.ammnet.org/).
 
