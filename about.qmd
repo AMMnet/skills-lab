@@ -4,6 +4,9 @@ image: profile.png
 about:
   template: trestles
   links:
+    - icon: globe
+      text: AMMnet home page
+      href: https://www.ammnet.org/
     - icon: twitter
       text: Twitter
       href: https://twitter.com
